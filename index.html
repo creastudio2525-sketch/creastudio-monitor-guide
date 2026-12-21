@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CreaStudioMonitorの使い方。Windows 11にAndroidの画面を映す方法を、USB・Wi-Fi接続、会議での共有、タップ表示の画面例とともに案内します。">
+  <meta name="theme-color" content="#edf2f8">
+  <title>CreaStudioMonitor｜使い方ガイド</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="guide.css">
+  <script src="guide.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="CreaStudioMonitor、ページ先頭へ">
+        <img src="assets/app-icon.png" width="36" height="36" alt="">
+        <span>CreaStudioMonitor<small>使い方ガイド</small></span>
+      </a>
+      <nav class="nav" aria-label="ページ内の目次">
+        <a href="#setup">準備</a>
+        <a href="#usb">USB</a>
+        <a href="#wifi">Wi-Fi</a>
+        <a href="#present">画面共有</a>
+        <a href="#faq">困ったとき</a>
+      </nav>
+      <a class="button button-primary header-download" href="#app-download"><i class="download-icon" aria-hidden="true"></i>ダウンロード</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span></span> Windows 11用の画面共有アプリ</p>
+        <h1 id="hero-title"><span>Androidの画面を</span><span>Windowsに映す。</span></h1>
+        <p class="hero-description">USBまたはWi-Fiでスマホを接続。画面と音声を映して、会議やソフトのデモで共有できます。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#app-download"><i class="download-icon" aria-hidden="true"></i>ダウンロード</a>
+          <a class="button button-hero-outline" href="#usb">接続手順を見る</a>
+        </div>
+      </div>
+      <figure class="hero-image">
+        <a class="shot" data-zoom href="assets/overview.png" aria-label="CreaStudioMonitorの画面を拡大">
+          <img src="assets/overview.png" alt="CreaStudioMonitorにAndroidの地図画面が縦向きで表示され、右側に接続と音声の設定が並ぶ" fetchpriority="high" width="1770" height="1073">
+          <span class="zoom-icon" aria-hidden="true"></span>
+        </a>
+      </figure>
+    </section>
+
+    <div class="wrap requirements" aria-label="対応環境">
+      <div><span>PC</span><strong>Windows 11 x64</strong></div>
+      <div><span>スマホ</span><strong>Android 12 以降</strong></div>
+      <div><span>接続方法</span><strong>USB / 同じWi-Fi</strong></div>
+    </div>
+
+    <section class="chapter wrap" id="app-download" aria-labelledby="download-title">
+      <div class="download-card">
+        <img src="assets/app-icon.png" width="72" height="72" alt="">
+        <div class="download-copy">
+          <h2 id="download-title">CreaStudioMonitor <span class="version">v0.1.1</span></h2>
+          <p>Windows 11 x64用。ZIPを展開して起動できます。</p>
+        </div>
+        <div class="download-action">
+          <a class="button button-primary" href="https://github.com/creastudio2525-sketch/creastudio-monitor-guide/releases/download/v0.1.1/CreaStudioMonitor-v0.1.1-Win11-x64.zip" data-local-download="downloads/CreaStudioMonitor-v0.1.1-Win11-x64.zip" download><i class="download-icon" aria-hidden="true"></i>Windows版をダウンロード</a>
+          <span>ZIP 約164 MB</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter wrap" id="setup" aria-labelledby="setup-title">
+      <div class="split setup-layout">
+        <div class="chapter-intro">
+          <h2 id="setup-title">最初にすること</h2>
+          <ol class="steps">
+            <li><div><h3>ZIPを展開して起動する</h3><p>ダウンロードしたZIPをWindowsで「すべて展開」し、展開先の <code>CreaStudioMonitor.exe</code> を開きます。</p></div></li>
+            <li><div><h3>Androidの設定を開く</h3><p>スマホに専用アプリを入れる必要はありません。設定で「開発者向けオプション」を検索します。見つからない場合は、端末情報の「ビルド番号」を7回タップします。機種によって設定の場所は異なります。</p></div></li>
+          </ol>
+          <p class="text-links"><a href="#usb">USBの手順</a><a href="#wifi">Wi-Fiの手順</a></p>
+        </div>
+        <figure class="figure">
+          <a class="shot" data-zoom href="assets/start.png" aria-label="起動直後のアプリ画面を拡大">
+            <img src="assets/start.png" alt="起動直後のCreaStudioMonitor。右側にUSBとWi-Fiの接続ボタンがある" width="1770" height="1073" loading="lazy">
+            <span class="zoom-icon" aria-hidden="true"></span>
+          </a>
+          <figcaption>起動すると、右側で接続方法と端末を選べます。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="chapter section-tint" id="usb" aria-labelledby="usb-title">
+      <div class="wrap">
+        <div class="chapter-heading">
+          <h2 id="usb-title">USBで接続する</h2>
+          <p>データ転送に対応したUSBケーブルを使います。</p>
+        </div>
+        <ol class="guide-cards three">
+          <li class="guide-card">
+            <div class="card-copy"><h3>USBデバッグをオンにする</h3><p>Androidの「開発者向けオプション」を開き、「USBデバッグ」をオンにします。</p></div>
+            <figure class="figure"><a class="shot" data-zoom href="assets/android-usb.png" aria-label="AndroidのUSBデバッグ設定例を拡大"><img src="assets/android-usb.png" width="690" height="714" alt="Androidの開発者向けオプションでUSBデバッグをオンにした設定例" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a><figcaption>Android設定の画面例</figcaption></figure>
+          </li>
+          <li class="guide-card">
+            <div class="card-copy"><h3>ケーブルをつなぎ、PCを許可する</h3><p>アプリの「USB」を選びます。Androidに確認が出たら、接続したPCを確認して「許可」を押します。</p></div>
+            <figure class="figure"><a class="shot" data-zoom href="assets/usb-permission.png" aria-label="Windows側の接続許可待ち画面を拡大"><img src="assets/usb-permission.png" width="416" height="645" alt="CreaStudioMonitorのUSBタブにAndroidでUSBデバッグを許可するよう表示されている" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a><figcaption>Windows側の許可待ち表示</figcaption></figure>
+          </li>
+          <li class="guide-card">
+            <div class="card-copy"><h3>「接続済み」を確認する</h3><p>許可済みのUSB端末が1台なら自動で映像が出ます。複数台あるときは端末を選んで「接続」を押します。</p></div>
+            <figure class="figure"><a class="shot" data-zoom href="assets/usb-connected.png" aria-label="USBで接続済みの画面を拡大"><img src="assets/usb-connected.png" width="416" height="518" alt="USB接続の端末名の下に緑色の点と接続済みの表示がある" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a><figcaption>緑の点と「接続済み」が表示されます。</figcaption></figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="chapter wrap" id="wifi" aria-labelledby="wifi-title">
+      <div class="chapter-heading">
+        <h2 id="wifi-title">Wi-Fiで接続する</h2>
+        <p>AndroidとPCを同じWi-Fiにつなぎます。初回は、AndroidとPCのペア設定が必要です。</p>
+      </div>
+      <ol class="guide-cards three">
+        <li class="guide-card">
+          <div class="card-copy"><h3>Androidでコードを表示する</h3><p>「ワイヤレスデバッグ」をオンにし、項目名をタップして詳細を開きます。「ペア設定コードによるデバイスのペア設定」を選びます。</p></div>
+          <figure class="figure"><a class="shot" data-zoom href="assets/android-wifi.png" aria-label="Androidのワイヤレスデバッグのペア設定例を拡大"><img src="assets/android-wifi.png" width="690" height="714" alt="Androidのペア設定画面に6桁のコードとペア設定用IPアドレスとポートが表示される例" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a><figcaption>Android設定の画面例。コードとアドレスは説明用です。</figcaption></figure>
+        </li>
+        <li class="guide-card">
+          <div class="card-copy"><h3>Windows側でペア設定する</h3><p>「Wi-Fi」→「Wi-Fiのペア設定・手動接続」を開きます。Androidの小窓に出たIPアドレスとポート、6桁のコードを入力して「ペア設定」を押します。</p></div>
+          <figure class="figure"><a class="shot" data-zoom href="assets/wifi-pair-form.png" aria-label="CreaStudioMonitorのWi-Fiペア設定フォームを拡大"><img src="assets/wifi-pair-form.png" width="416" height="584" alt="Wi-Fiのペア設定・手動接続を開き、ペア設定用のアドレスと6桁のコードを入力した例" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a><figcaption>Androidのコードを表示したまま入力します。</figcaption></figure>
+        </li>
+        <li class="guide-card">
+          <div class="card-copy"><h3>端末を選んで接続する</h3><p>登録した端末が一覧に出たら選び、「接続」を押します。出てこないときは、下の手動接続を試します。</p></div>
+          <figure class="figure"><a class="shot" data-zoom href="assets/wifi-ready.png" aria-label="Wi-Fiのペア設定後に端末を選ぶ画面を拡大"><img src="assets/wifi-ready.png" width="416" height="540" alt="Wi-Fiタブでペア設定が完了し、端末一覧と接続ボタンが表示されている" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a><figcaption>登録した端末は「接続する端末」に表示されます。</figcaption></figure>
+        </li>
+      </ol>
+      <div class="manual-note">
+        <div><h3>端末が一覧に出ないとき</h3><p>Androidの「ワイヤレスデバッグ」のメイン画面にある <strong>接続用IPアドレスとポート</strong> を確認します。CreaStudioMonitorの「接続用 IPアドレス:ポート」に入力して、「手動で接続」を押してください。</p><p class="note">ペア設定の小窓に出るポートと、接続用ポートは別です。</p></div>
+        <figure class="figure"><a class="shot" data-zoom href="assets/wifi-manual.png" aria-label="Wi-Fi手動接続の入力欄を拡大"><img src="assets/wifi-manual.png" width="416" height="183" alt="接続用IPアドレスとポートの入力欄と手動で接続ボタン" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a></figure>
+      </div>
+    </section>
+
+    <section class="chapter section-tint" id="present" aria-labelledby="present-title">
+      <div class="wrap">
+        <div class="chapter-heading">
+          <h2 id="present-title">会議で画面と音声を共有する</h2>
+          <p>接続すると、設定画面とは別にプレゼン用の共有ウィンドウが開きます。</p>
+        </div>
+        <div class="split present-layout">
+          <figure class="figure">
+            <a class="shot" data-zoom href="assets/share-window.png" aria-label="プレゼン用の共有ウィンドウを拡大"><img src="assets/share-window.png" alt="暗い背景と横向きのAndroid画面だけを表示する共有ウィンドウ" width="1329" height="720" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a>
+            <figcaption>共有ウィンドウには、スマホの枠と映像が表示されます。</figcaption>
+          </figure>
+          <div>
+            <ol class="steps">
+              <li><div><h3>共有するウィンドウを選ぶ</h3><p>TeamsやZoomでウィンドウ共有を開き、<strong>CreaStudioMonitor – 共有</strong> を選びます。必要なら、アプリ右上の「共有ウィンドウ」で前面に出せます。</p></div></li>
+              <li><div><h3>スマホの音も共有する</h3><p>アプリの「スマホ音声」をオンにします。会議アプリ側でも、Teamsの「サウンドを含める」やZoomの「サウンドを共有」をオンにします。</p></div></li>
+            </ol>
+            <figure class="figure inset-figure"><a class="shot" data-zoom href="assets/audio-switch.png" aria-label="スマホ音声のスイッチを拡大"><img src="assets/audio-switch.png" width="416" height="149" alt="スマホ音声が転送中で、スイッチがオンになっている設定欄" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter wrap" id="controls" aria-labelledby="controls-title">
+      <div class="chapter-heading">
+        <h2 id="controls-title">回転とタップ位置を使う</h2>
+        <p>スマホ本体と、Windowsに映した画面の両方から操作できます。</p>
+      </div>
+      <div class="control-grid">
+        <article class="guide-card control-card">
+          <div class="card-copy"><h3>端末を回して縦・横を切り替える</h3><p>Androidの画面が回転すると、Windows側の映像とスマホ枠も自動で切り替わります。切り替わらないときは、Androidの自動回転と表示中アプリの対応を確認します。</p></div>
+          <figure class="figure"><a class="shot" data-zoom href="assets/landscape.png" aria-label="横向きになったCreaStudioMonitorの画面を拡大"><img src="assets/landscape.png" width="1770" height="1073" alt="Androidの画面が横向きに切り替わり、向きの欄に横と自動追従が表示されたCreaStudioMonitor" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a></figure>
+        </article>
+        <article class="guide-card control-card">
+          <div class="card-copy"><h3>押した場所をリングで見せる</h3><p>「タップ位置を表示」をオンにします。Windowsのクリックは水色、位置を取得できる機種の指タップは紫で表示されます。</p></div>
+          <div class="tap-demo">
+            <figure class="figure"><a class="shot" data-zoom href="assets/tap-rings.png" aria-label="水色と紫のタップリングを拡大"><img src="assets/tap-rings.png" width="384" height="795" alt="デモ画面の地図に水色と紫の光るリングが重ねて表示されている" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a></figure>
+            <div>
+              <ul class="tap-legend"><li><i class="ring mouse" aria-hidden="true"></i>マウス</li><li><i class="ring finger" aria-hidden="true"></i>指タップ</li></ul>
+              <figure class="figure"><a class="shot" data-zoom href="assets/tap-switch.png" aria-label="タップ位置を表示する設定を拡大"><img src="assets/tap-switch.png" width="416" height="183" alt="タップ位置を表示するスイッチがオンになっている設定欄" loading="lazy"><span class="zoom-icon" aria-hidden="true"></span></a></figure>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter section-tint" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="chapter-heading"><h2 id="faq-title">困ったとき</h2></div>
+        <div class="faq-list">
+          <details><summary>スマホにもアプリを入れる必要はある？</summary><p>専用アプリのインストールは不要です。USB接続ではUSBデバッグを、Wi-Fi接続ではワイヤレスデバッグをオンにしてください。</p></details>
+          <details><summary>USBで端末が見つからない</summary><p>スマホのロックを解除し、USBデバッグの許可画面を確認します。充電専用のケーブルを使っている場合は、データ転送対応のケーブルに交換します。機種によってはWindows側にUSBドライバーが必要です。</p></details>
+          <details><summary>Wi-Fiのペア設定ができない</summary><p>両方の端末が同じWi-Fiにいることを確認し、Androidでペア設定画面を開き直して新しいコードを入力します。端末間通信が制限されたネットワークではUSB接続を使えます。<a href="https://developer.android.com/tools/adb?hl=ja#connect-to-a-device-over-wi-fi">Androidの公式接続手順</a></p></details>
+          <details><summary>会議の参加者にスマホの音が聞こえない</summary><p>CreaStudioMonitorの「スマホ音声」がオンで「転送中」になっているか確認します。会議アプリのPC音声共有もオンにします。内容によってはAndroid側の制限で音声を取得できない場合があります。<a href="https://support.microsoft.com/en-us/teams/meetings/share-sound-from-your-computer-in-microsoft-teams-meetings-or-live-events">Teamsの音声共有</a> · <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0063608">Zoomの音声共有</a></p></details>
+          <details><summary>指で押しても紫のリングが出ない</summary><p>「タップ位置を表示」がオンか確認します。アプリに「Android標準のタップ表示を使います」と出ている機種では、Androidの標準マークで指タップの位置を表示します。</p></details>
+          <details><summary>共有画面を閉じたら映像が止まった</summary><p>共有ウィンドウを閉じると端末との接続を終了します。映像を続けたい場合は、会議アプリ側で共有だけを停止し、CreaStudioMonitorのウィンドウは開いたままにします。</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><img src="assets/wordmark.png" alt="CreaStudio" width="136" height="41"><p>画面例はCreaStudioMonitor v0.1.1。端末名、コード、アドレスは説明用です。</p></div>
+      <a href="#top">ページ先頭へ <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog id="image-viewer" aria-labelledby="viewer-caption">
+    <div class="viewer-toolbar"><p id="viewer-caption"></p><button class="viewer-close" type="button" aria-label="画像を閉じる">×</button></div>
+    <img id="viewer-image" alt="">
+  </dialog>
+</body>
+</html>
