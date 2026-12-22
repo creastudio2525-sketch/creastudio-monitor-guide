@@ -34,9 +34,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 
 .site-header { position: sticky; top: 0; z-index: 5; background: #fcfdffed; border-bottom: 1px solid #dbe5f1; backdrop-filter: blur(16px); }
 .header-inner { min-height: 69px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-size: 16px; font-weight: 780; line-height: 1.15; text-decoration: none; white-space: nowrap; }
-.brand img { flex: none; border-radius: 10px; }
-.brand small { display: block; margin-top: 4px; font-size: 10px; font-weight: 700; color: var(--muted); }
+.brand { display: flex; align-items: center; width: clamp(150px, 24vw, 224px); max-width: 100%; min-width: 0; min-height: 44px; text-decoration: none; }
+.brand img { display: block; width: 100%; height: auto; }
 .nav { display: flex; gap: clamp(12px, 2vw, 28px); align-items: center; }
 .nav a { position: relative; display: inline-flex; align-items: center; min-height: 44px; color: #405570; font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .nav a:hover, .nav a[aria-current] { color: var(--blue-deep); }
@@ -215,8 +214,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 }
 
 @media (max-width: 610px) {
-  .brand { font-size: 14px; gap: 5px; }
-  .brand img { width: 30px; height: 30px; }
   .hero { border-radius: 17px; padding: 23px 16px 17px; gap: 21px; }
   .hero-kicker { font-size: 11px; margin-bottom: 10px; }
   .hero-description { font-size: 13px; }
